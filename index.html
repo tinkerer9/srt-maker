@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>SRT Editor</title>
+
+	<script src="script.js"></script>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<h1>SRT Editor</h1><hr><br>
+
+
+	<button id="showOptionsBtn" onclick="showOptions()">New Caption</button>
+
+	<div id="newCaptionInfo">
+		<div id="currentTimestampBox">
+			<h4>Current Timestamp</h4>
+			<p id="currentTimestamp">00:00:00,000</p>
+		</div>
+
+		<br><input type="text" id="startTime" placeholder="Start">
+		<br><input type="text" id="endTime" placeholder="End">
+		<br><textarea type="text" id="captionValue" rows=2 placeholder="Caption"></textarea>
+
+		<br><br><button id="makeCaptionBtn" onclick="addCaption()">Create Caption</button>
+	</div>
+
+	<h3>Reference Video</h3>
+	<video id="video" controls width="320"></video>
+	<br id="videoBr" hidden><button id="hideVideoBtn" onclick="hideVideo()">Hide Refernece Video</button><br id="videoBr" hidden>
+	<label id="uploadLabel" for="uploadFile">Upload video: </label><input id="uploadFile" type="file" accept=".avi, .mpeg, .mp2, .mp4" onchange="loadVideo()"><br><br>
+
+
+	<h3>SRT File</h3>
+	<textarea type="text" id="srtCode" rows=5 oninput="srtClicked()"></textarea>
+	<button id="copySrtBtn" onclick="copySrt()">Copy code to clipboard</button>
+	<button id="downloadTxtBtn" onclick="downloadTxt()">Download code as .TXT</button>
+	<button id="downloadSrtBtn" onclick="downloadSrt()">Download code as .SRT</button>
+	<button id="downloadOtherBtn" onclick="downloadOther()">Download as other type</button>
+</body>
+</html>

@@ -1,0 +1,51 @@
+body {
+	text-align: center;
+}
+
+#startTime, #endTime {
+	width: 100px;
+}
+
+#captionValue {
+	width: 400px;
+}
+
+#newCaptionInfo {
+	display: none;
+}
+
+#srtCode {
+	width: 90%;
+	margin-top: 30px;
+	margin-left: 30px;
+	margin-right: 30px;
+}
+
+#video {
+	display: none;
+}
+
+#hideVideoBtn {
+	display: none;
+}
+
+#video, button {
+	max-width: 500px;
+  	margin: auto;
+}
+
+#uploadLabel {
+	display: inline-block;
+	margin-right: 10px;
+}
+
+#uploadFile {
+	display: inline-block;
+}
+
+#currentTimestampBox {
+	display: none;
+}
+
+
+
